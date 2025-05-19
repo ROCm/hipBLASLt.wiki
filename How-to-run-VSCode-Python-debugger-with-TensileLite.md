@@ -55,7 +55,7 @@ cmake -DDEVELOP_MODE=ON -DCMAKE_PREFIX_PATH=/opt/rocm ..
 
 ## Step 2: Write ``tasks.json``
 
-If VSCode is also connected into the docker, you can execute the ``Tensile.sh`` directly and have the ``DEBUGPY_ENABLE=1" set with ``env`` after ``args``.
+If VSCode is also connected into the docker, you can execute the ``Tensile.sh`` directly and have the ``DEBUGPY_ENABLE=1`` set with ``env`` after ``args``.
 
 ```
 {
