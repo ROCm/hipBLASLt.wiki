@@ -15,7 +15,7 @@ cd build
 cmake -DDEVELOP_MODE=ON -DCMAKE_PREFIX_PATH=/opt/rocm ..
 ./Tensile.sh <path-to-yaml> .
 ```
-# Step 2: Write the ``launch.json``
+## Step 2: Write the ``launch.json``
 
 Create a ``launch.json`` and put it under ``.vscode``
 
