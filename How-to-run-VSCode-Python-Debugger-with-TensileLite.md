@@ -2,7 +2,7 @@ There are two options to run the Python debugger with TensileLite. The first one
 
 Make sure you have ``debugpy`` installed under your environment.
 
-# Option 1: Run the Debugger with Python file ``Tensile`` (By @Serge45)
+# Option 1: Run the Debugger with Python File ``Tensile`` (By @Serge45)
 
 ## Step 1: Run TensileLite Once to Generate the ``rocisa`` Module
 
@@ -38,7 +38,7 @@ Create a ``launch.json`` and put it under ``.vscode``
 }
 ```
 
-# Option 2: Run the Debugger directly with ``Tensile.sh``
+# Option 2: Run the Debugger Directly with ``Tensile.sh``
 
 This method requires a ``tasks.json`` and a ``launch.json``. **The VSCode is in the host and TensileLite is executed in the docker**. If both VSCode and TensileLite are in the docker, then you'll have to make some changes in ``tasks.json``.
 
