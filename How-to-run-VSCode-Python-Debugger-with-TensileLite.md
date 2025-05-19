@@ -1,6 +1,6 @@
 There are two options to run the Python debugger with TensileLite. The first one is to run TensileLite with CMake and ``Tensile.sh`` once to build the ``rocisa`` Python module, then run the debugger directly with Python ``Tensile``. The second one is to run the debugger directly using ``Tensile.sh``.
 
-Make sure you have ``debugpy`` installed under your environment.
+Make sure you have ``debugpy`` installed under your environment. ``debugpy`` does not support multi-process debugging, so make sure you set ``CpuThreads`` to ``0``.
 
 # Option 1: Run the Debugger with Python File ``Tensile`` (By @Serge45)
 
